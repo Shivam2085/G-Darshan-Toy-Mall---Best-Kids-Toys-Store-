@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G Darshan Toy Mall</title>
+
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('toy1.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 40px;
+    background: rgba(0,0,0,0.6);
+    padding: 10px;
+    animation: fadeIn 2s ease-in;
+}
+.btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #ff6f00;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    background: #111;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+/* SECTION */
+section {
+    padding: 40px;
+    text-align: center;
+    animation: fadeUp 1s ease;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* CONTACT */
+.contact {
+    background: #f5f5f5;
+}
+
+/* MAP */
+.map iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+@keyframes fadeUp {
+    from {opacity:0; transform: translateY(30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div>
+        <h1>G Darshan Toy Mall</h1>
+        <p>Best Kids Toy Store in Anand</p>
+        <button class="btn" onclick="callNow()">📞 Call Now</button>
+    </div>
+</div>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We offer a wide range of toys, games, and kids accessories. Visit us for best quality and price.</p>
+</section>
+
+<section id="gallery">
+    <h2>Our Products</h2>
+    <div class="gallery">
+        <img src="toy1.jpg">
+        <img src="toy2.jpg">
+        <img src="toy3.jpg">
+        <img src="toy4.jpg">
+        <img src="toy5.jpg">
+        <img src="toy6.jpg">
+        <img src="toy7.jpg">
+        <img src="toy8.jpg">
+        <img src="toy9.jpg">
+        <img src="toy10.jpg">
+        <img src="toy11.jpg">
+        <img src="toy12.jpg">
+        <img src="toy13.jpg">
+        <img src="toy14.jpg">
+        <img src="toy15.jpg">
+        <img src="toy16.jpg">
+        <img src="toy17.jpg">
+        <img src="toy18.jpg">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Anand, Gujarat</p>
+    <p>📞 Mobile: 9825540718</p>
+    <p>☎️ Landline: 02692 245 976</p>
+</section>
+
+<section class="map">
+    <h2>Our Location</h2>
+    <!-- Replace link below with your Google Maps embed -->
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G Darshan Toy Mall</title>
+
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('toy1.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 40px;
+    background: rgba(0,0,0,0.6);
+    padding: 10px;
+    animation: fadeIn 2s ease-in;
+}
+.btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #ff6f00;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    background: #111;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+/* SECTION */
+section {
+    padding: 40px;
+    text-align: center;
+    animation: fadeUp 1s ease;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* CONTACT */
+.contact {
+    background: #f5f5f5;
+}
+
+/* MAP */
+.map iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+@keyframes fadeUp {
+    from {opacity:0; transform: translateY(30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div>
+        <h1>G Darshan Toy Mall</h1>
+        <p>Best Kids Toy Store in Anand</p>
+        <button class="btn" onclick="callNow()">📞 Call Now</button>
+    </div>
+</div>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We offer a wide range of toys, games, and kids accessories. Visit us for best quality and price.</p>
+</section>
+
+<section id="gallery">
+    <h2>Our Products</h2>
+    <div class="gallery">
+        <img src="toy1.jpg">
+        <img src="toy2.jpg">
+        <img src="toy3.jpg">
+        <img src="toy4.jpg">
+        <img src="toy5.jpg">
+        <img src="toy6.jpg">
+        <img src="toy7.jpg">
+        <img src="toy8.jpg">
+        <img src="toy9.jpg">
+        <img src="toy10.jpg">
+        <img src="toy11.jpg">
+        <img src="toy12.jpg">
+        <img src="toy13.jpg">
+        <img src="toy14.jpg">
+        <img src="toy15.jpg">
+        <img src="toy16.jpg">
+        <img src="toy17.jpg">
+        <img src="toy18.jpg">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Anand, Gujarat</p>
+    <p>📞 Mobile: 9825540718</p>
+    <p>☎️ Landline: 02692 245 976</p>
+</section>
+
+<section class="map">
+    <h2>Our Location</h2>
+    <!-- Replace link below with your Google Maps embed -->
+    <iframe src="https://maps.google.com/maps?q=Anand%20Gujarat&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+    <p>© 2026 G Darshan Toy Mall</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/919825540718" target="_blank">💬</a>
+
+<script>
+function callNow(){
+    window.location.href="tel:9825540718";
+}
+</script>
+
+</body>
+</html></iframe>
+</section>
+
+<footer>
+    <p>© 2026 G Darshan Toy Mall</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/919825540718" target="_blank">💬</a>
+
+<script>
+function callNow(){
+    window.location.href="tel:9825540718";
+}
+</script>
+
+</body>
+</html>
